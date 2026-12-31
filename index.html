@@ -4,6 +4,12 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Yessenia Guzmán · Promotora Independiente</title>
+  <meta name="description" content="Yessenia Guzmán, promotora independiente y mentora de educación financiera en El Salvador. Aprende sobre ahorro, presupuesto, deudas y hábitos financieros, paso a paso y a tu propio ritmo."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="es_SV"/>
+  <meta property="og:title" content="Yessenia Guzmán · Promotora Independiente"/>
+  <meta property="og:description" content="Yessenia Guzmán, promotora independiente y mentora de educación financiera en El Salvador. Aprende sobre ahorro, presupuesto, deudas y hábitos financieros, paso a paso y a tu propio ritmo."/>
+  <meta property="og:url" content="https://yesseniaguzman.github.io/Yessenia-Guzman-Oficial/"/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -17,7 +23,7 @@
       --purple:#c5b8f0;
       --purple2:#ddd5fa;
       --purple-dim:#7b6faa;
-      --gray:#9b97b0;
+      --gray:#bdb9d0;
       --light:#1e1a30;
       --card:#130f22;
     }
@@ -59,6 +65,7 @@
       margin-top:1.8rem;
       font-size:.93rem;
       color:var(--gray);
+      font-weight:400;
       max-width:460px;
       line-height:1.85;
       opacity:0;
@@ -266,7 +273,7 @@
     .quien-label{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--purple);padding-top:.3rem}
     .quien-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.2vw,3.2rem);font-weight:300;line-height:1.15;margin-bottom:1.4rem;margin-top:.5rem;color:var(--white)}
     .quien-title em{font-style:italic;color:var(--purple)}
-    .quien-text{font-size:.92rem;color:var(--gray);line-height:1.85;margin-bottom:1rem}
+    .quien-text{font-size:.92rem;font-weight:400;color:var(--gray);line-height:1.85;margin-bottom:1rem}
     .quien-values{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
     .value-tag{padding:.35rem .9rem;border:1px solid rgba(197,184,240,.2);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);border-radius:2px}
 
@@ -274,7 +281,7 @@
     .section-label{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--purple);padding-top:.3rem}
     .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.2vw,3.2rem);font-weight:300;line-height:1.15;margin-bottom:1.4rem;color:var(--white)}
     .section-title em{font-style:italic;color:var(--purple)}
-    .section-text{font-size:.92rem;color:var(--gray);line-height:1.85;margin-bottom:1rem}
+    .section-text{font-size:.92rem;font-weight:400;color:var(--gray);line-height:1.85;margin-bottom:1rem}
     .section-header{margin-bottom:3.5rem}
 
     /* DIVIDER */
@@ -292,7 +299,7 @@
     .form-group{display:flex;flex-direction:column;gap:.35rem}
     .form-group label{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gray)}
     .form-group input,.form-group textarea{background:var(--light);border:1px solid rgba(197,184,240,.1);padding:.82rem 1rem;font-family:'DM Sans',sans-serif;font-size:.9rem;color:var(--white);outline:none;transition:border-color .2s;resize:none}
-    .form-group input::placeholder,.form-group textarea::placeholder{color:var(--purple-dim);opacity:.6}
+    .form-group input::placeholder,.form-group textarea::placeholder{color:#aaa4c4;opacity:1}
     .form-group input:focus,.form-group textarea:focus{border-color:var(--purple)}
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
     .btn-submit{padding:.88rem 2.5rem;background:var(--purple);color:var(--bg);font-family:'DM Sans',sans-serif;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;border:none;cursor:pointer;align-self:flex-start;transition:background .25s;font-weight:500}
@@ -302,8 +309,20 @@
     footer{background:var(--bg);padding:3rem 8vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;border-top:1px solid rgba(197,184,240,.08)}
     .footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--white);letter-spacing:.08em}
     .footer-logo span{color:var(--purple)}
-    .footer-legal{font-size:.7rem;color:rgba(240,238,248,.22);line-height:1.7;max-width:500px;text-align:center}
-    .footer-copy{font-size:.7rem;color:rgba(240,238,248,.22)}
+    .footer-legal{font-size:.8rem;font-weight:400;color:var(--gray);line-height:1.7;max-width:760px;text-align:center}
+    .footer-copy{font-size:.78rem;color:var(--gray)}
+
+    /* APRENDER */
+    #aprender{padding:6rem 8vw;background:var(--bg)}
+    .aprender-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+    .aprender-card{background:var(--card);border:1px solid rgba(197,184,240,.16);border-top:2px solid rgba(196,154,60,.7);border-radius:12px;padding:1.8rem 1.5rem}
+    .aprender-card h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;color:var(--purple2);margin-bottom:.8rem}
+    .aprender-card p{font-size:.92rem;font-weight:400;color:var(--gray);line-height:1.8}
+    .mentorias{margin-top:2rem;padding:1.8rem;border-left:2px solid rgba(197,184,240,.4);background:var(--bg2)}
+    .mentorias h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;color:var(--gold2);margin-bottom:.6rem}
+    .mentorias p{font-size:.92rem;font-weight:400;color:var(--gray);line-height:1.8}
+    .form-note{font-size:.85rem;font-weight:400;color:var(--purple2);line-height:1.7}
+    .hero-name p, .hero-role{display:block;margin-top:.35rem;font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:400;letter-spacing:.02em;color:var(--gold2)}
 
     /* ANIMATIONS */
     @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
@@ -312,6 +331,9 @@
     .reveal.visible{opacity:1;transform:translateY(0)}
 
     /* RESPONSIVE */
+    @media(max-width:1100px){
+      .aprender-grid{grid-template-columns:repeat(2,1fr)}
+    }
     @media(max-width:900px){
       #inicio{grid-template-columns:1fr}
       .hero-right{height:80vw}
@@ -323,6 +345,11 @@
       .hero-photo img{max-height:420px}
       .slide-item{flex:0 0 260px;height:380px}
     }
+    @media(max-width:560px){
+      .aprender-grid{grid-template-columns:1fr}
+      .form-row{grid-template-columns:1fr}
+      #aprender{padding:4.5rem 8vw}
+    }
   </style>
 </head>
 <body>
@@ -332,6 +359,7 @@
   <a href="#inicio" class="nav-logo">Yessenia <span>Guzmán</span></a>
   <ul class="nav-links">
     <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#aprender">Qué aprenderás</a></li>
     <li><a href="#quien-soy">Sobre mí</a></li>
     <li><a href="#galeria">Galería</a></li>
     <li><a href="#contacto">Contacto</a></li>
@@ -342,16 +370,13 @@
 <section id="inicio">
   <div class="hero-left">
     <h1 class="hero-title">
-      Construye una vida libre,<br/>
-      donde tu ingreso<br/>
-      no dependa de <em>tu tiempo</em>
+      Aprende a organizar tus finanzas<br/>
+      y a cuidar tus metas, <em>paso a paso</em>
     </h1>
     <p class="hero-sub">
-      No necesitas experiencia ni grandes inversiones para comenzar.<br><br>
-      Te guío paso a paso para que desarrolles disciplina, mentalidad y habilidades que te permitan generar ingresos en el mundo digital.<br><br>
-      Este no es solo un negocio, es un proceso de transformación personal y financiera.
+      Comparto educación financiera sencilla sobre ahorro, presupuesto, deudas y hábitos. Te acompaño a comprender estos temas para que tomes decisiones informadas, a tu propio ritmo.
     </p>
-    <p class="hero-name">Mentora en Crecimiento Financiero · <span>Yessenia Guzmán</span></p>
+    <div class="hero-name"><span>Yessenia Guzmán</span> · Promotora Independiente<span class="hero-role">Mentora de educación financiera</span></div>
   </div>
 
   <div class="hero-right">
@@ -382,10 +407,10 @@
   </div>
   <div class="frases-grid">
     <div class="frase-card reveal">
-      <p class="frase-text">Acompaño a personas a desarrollar una mentalidad sólida, construir ingresos inteligentes y crear una vida alineada con su propósito.</p>
+      <p class="frase-text">Acompaño a personas a comprender sus finanzas personales y a desarrollar hábitos alineados con su propósito.</p>
     </div>
     <div class="frase-card reveal">
-      <p class="frase-text">Más que una oportunidad, un camino de evolución personal y financiera.</p>
+      <p class="frase-text">Un espacio para aprender sobre educación financiera y crecimiento personal, a tu propio ritmo.</p>
     </div>
     <div class="frase-card reveal">
       <p class="frase-text">Guiando a individuos hacia su máximo potencial, dentro y fuera del ámbito financiero.</p>
@@ -393,22 +418,54 @@
   </div>
 </section>
 
+<!-- APRENDER -->
+<section id="aprender">
+  <div class="section-header reveal">
+    <p class="section-label">Educación financiera</p>
+    <h2 class="section-title">Qué puedes aprender aquí</h2>
+  </div>
+  <div class="aprender-grid">
+    <article class="aprender-card reveal">
+      <h3>Ahorro</h3>
+      <p>Conceptos básicos sobre el ahorro, el fondo de emergencia y las metas personales.</p>
+    </article>
+    <article class="aprender-card reveal">
+      <h3>Presupuesto</h3>
+      <p>Cómo registrar y organizar los gastos del día a día y distinguir entre gastos fijos y variables.</p>
+    </article>
+    <article class="aprender-card reveal">
+      <h3>Deudas</h3>
+      <p>Cómo entender los créditos, los costos asociados y las condiciones de un contrato antes de firmarlo.</p>
+    </article>
+    <article class="aprender-card reveal">
+      <h3>Hábitos</h3>
+      <p>Ideas para reflexionar sobre tus decisiones de compra y desarrollar hábitos más conscientes con el dinero.</p>
+    </article>
+  </div>
+  <div class="mentorias reveal">
+    <h3>Mentorías</h3>
+    <p>Las mentorías son espacios educativos para comprender temas de finanzas personales y resolver dudas generales. Si te interesa conocer más, puedes escribirme para preguntar por los temas que te gustaría aprender.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
 <!-- IMAGE SLIDER -->
 <section id="galeria">
   <div class="galeria-header reveal">
     <p class="section-label">Inspiración</p>
-    <h2 class="section-title">Eleva tu <em>estándar</em></h2>
+    <h2 class="section-title">Aprender con <em>propósito</em></h2>
   </div>
   <div class="slider-wrapper">
     <div class="slider-track" id="sliderTrack">
       <div class="slide-item">
-        <img src="IMAGEN 1.jpeg" alt="Eleva tu estándar financiero y personal"/>
+        <img src="IMAGEN 1.jpeg" alt="La libertad está en ser dueños de nuestra propia vida"/>
       </div>
       <div class="slide-item">
         <img src="IMAGEN 2.jpeg" alt="Cada decisión financiera te acerca a la vida que deseas"/>
       </div>
       <div class="slide-item">
-        <img src="IMAGEN 3.jpeg" alt="La libertad está en ser dueños de nuestra propia vida"/>
+        <img src="IMAGEN 3.jpeg" alt="Diseño con el mensaje «Eleva tu estándar financiero y personal»"/>
       </div>
       <div class="slide-item">
         <video autoplay muted loop playsinline>
@@ -432,14 +489,14 @@
     <h2 class="quien-title">¿Quién <em>soy?</em></h2>
   </div>
   <div class="reveal">
-    <p class="quien-text">Soy una mujer comprometida con el crecimiento constante, guiando a personas que desean transformar su mentalidad, elevar su vida financiera y reconectar con su propósito.</p>
-    <p class="quien-text">Mi enfoque va más allá de los resultados económicos: creo en el desarrollo integral, donde la disciplina, la educación y la conciencia se convierten en la base de una vida en expansión.</p>
-    <p class="quien-text">Hoy formo parte de una visión global que conecta oportunidades con personas decididas a construir una realidad diferente.</p>
+    <p class="quien-text">Soy una promotora independiente y mentora de educación financiera, comprometida con el crecimiento constante. Comparto información con personas que desean comprender mejor sus finanzas personales y reconectar con su propósito.</p>
+    <p class="quien-text">Mi enfoque es educativo y personal: creo en el desarrollo integral, donde la disciplina, la educación y la conciencia acompañan el aprendizaje.</p>
+    <p class="quien-text">Hoy comparto educación financiera de manera sencilla, para que cada persona pueda tomar decisiones informadas.</p>
     <div class="quien-values">
-      <div class="value-tag">💡 Inversiones</div>
+      <div class="value-tag">💡 Educación financiera</div>
       <div class="value-tag">🌿 Mindfulness</div>
-      <div class="value-tag">📈 Personal Growth</div>
-      <div class="value-tag">🌐 Global Community</div>
+      <div class="value-tag">📈 Crecimiento personal</div>
+      <div class="value-tag">🌐 Comunidad</div>
     </div>
   </div>
 </section>
@@ -450,12 +507,12 @@
 <section id="contacto">
   <div class="contact-left reveal">
     <p class="section-label">Contacto Directo</p>
-    <h2 class="section-title">Hablemos de<br/>tu <em>oportunidad</em></h2>
-    <p class="section-text">Estoy aquí para acompañarte en cada paso. Escríbeme y encontramos juntos el camino ideal para ti.</p>
+    <h2 class="section-title">Conversemos sobre<br/>lo que te gustaría <em>aprender</em></h2>
+    <p class="section-text">Escríbeme si te gustaría hacer una pregunta sobre educación financiera o sobre las mentorías.</p>
     <div class="contact-info">
       <div class="contact-item">
         <div class="contact-dot"></div>
-        <span class="contact-item-text"><strong style="color:var(--purple2);font-weight:400">Yessenia Guzmán</strong><br/>Promotora Independiente</span>
+        <span class="contact-item-text"><strong style="color:var(--purple2);font-weight:400">Yessenia Guzmán · Promotora Independiente</strong><br/>Mentora de educación financiera</span>
       </div>
       <div class="contact-item">
         <div class="contact-dot"></div>
@@ -474,30 +531,31 @@
   <div class="contact-form reveal">
     <div class="form-row">
       <div class="form-group">
-        <label>Nombre</label>
-        <input type="text" placeholder="Tu nombre"/>
+        <label for="contacto-nombre">Nombre</label>
+        <input id="contacto-nombre" type="text" placeholder="Tu nombre" autocomplete="given-name" aria-required="true"/>
       </div>
       <div class="form-group">
-        <label>Apellido</label>
-        <input type="text" placeholder="Tu apellido"/>
+        <label for="contacto-apellido">Apellido</label>
+        <input id="contacto-apellido" type="text" placeholder="Tu apellido" autocomplete="family-name"/>
       </div>
     </div>
     <div class="form-group">
-      <label>Correo electrónico</label>
-      <input type="email" placeholder="correo@ejemplo.com"/>
+      <label for="contacto-correo">Correo electrónico</label>
+      <input id="contacto-correo" type="email" placeholder="correo@ejemplo.com" autocomplete="email" aria-required="true"/>
     </div>
     <div class="form-group">
-      <label>Teléfono / WhatsApp</label>
-      <input type="tel" placeholder="+503 0000-0000"/>
+      <label for="contacto-telefono">Teléfono / WhatsApp (opcional)</label>
+      <input id="contacto-telefono" type="tel" placeholder="+503 0000-0000" autocomplete="tel"/>
     </div>
     <div class="form-group">
-      <label>¿En qué área deseas crecer?</label>
-      <input type="text" placeholder="Finanzas, Mindfulness, Inversiones, Comunidad…"/>
+      <label for="contacto-area">¿Qué tema te gustaría aprender?</label>
+      <input id="contacto-area" type="text" placeholder="Finanzas, ahorro, presupuesto, deudas, hábitos…"/>
     </div>
     <div class="form-group">
-      <label>Mensaje</label>
-      <textarea rows="4" placeholder="¿En qué puedo acompañarte?"></textarea>
+      <label for="contacto-mensaje">Mensaje</label>
+      <textarea id="contacto-mensaje" rows="4" placeholder="¿En qué puedo acompañarte?" aria-required="true" aria-describedby="aviso-privacidad"></textarea>
     </div>
+    <p class="form-note" id="aviso-privacidad">Por favor, no incluyas datos bancarios ni documentos personales. El botón abrirá tu aplicación de correo para que revises y envíes el mensaje; usaré la información únicamente para responder a tu consulta.</p>
     <button class="btn-submit" onclick="enviarCorreo()">Enviar mensaje</button>
   </div>
 </section>
@@ -506,7 +564,7 @@
 <footer>
   <div class="footer-logo">Yessenia <span>Guzmán</span></div>
   <div class="footer-legal">
-    Página personal de Yessenia Guzmán, Promotora Independiente. Comprometida con el crecimiento personal, financiero y espiritual de quienes forman parte de esta comunidad global.
+    Página personal de Yessenia Guzmán, promotora independiente. No es un canal oficial de ninguna empresa. El contenido es educativo e informativo y no constituye asesoría financiera personalizada. Toda inversión implica riesgos, incluida la posibilidad de perder dinero.
   </div>
   <div class="footer-copy">© 2026 · Yessenia Guzmán</div>
 </footer>
@@ -562,11 +620,11 @@
     const cuerpo = encodeURIComponent(
       'Nombre: ' + nombre + ' ' + apellido + '\n' +
       'Correo: ' + email + '\n' +
-      'Teléfono: ' + telefono + '\n' +
+      (telefono.trim() ? 'Teléfono: ' + telefono.trim() + '\n' : '') +
       'Área de interés: ' + servicio + '\n\n' +
       'Mensaje:\n' + mensaje
     );
-    window.location.href = 'mailto:yesseniaguzman@email.com?subject=' + asunto + '&body=' + cuerpo;
+    window.location.href = 'mailto:yesseniaguzman1103@gmail.com?subject=' + asunto + '&body=' + cuerpo;
   }
 </script>
 </body>
